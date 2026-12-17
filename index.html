@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>《越頭》社區聯合發表會｜歌詞本</title>
+<meta name="description" content="恁的演唱會 第59場 暨《越頭》社區聯合發表會 手機歌詞本｜2026.12.20 臺北表演藝術中心">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="《越頭》社區聯合發表會｜歌詞本">
+<meta property="og:description" content="12 首生命之歌的歌詞，演出時可以對照著看。">
+<meta property="og:image" content="img/icon-512.png">
+<style>
+@font-face { font-family: "Chiron GoRound TC"; src: url(fonts/chiron-regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Chiron GoRound TC"; src: url(fonts/chiron-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root {
+  --red: #CB1237; --blue: #0068B3; --green: #23A357; --ink: #222; --gray: #8a8a8a; --line: #e6e6e6;
+  --fs: 21px;
+  --stripe: repeating-linear-gradient(90deg, var(--red) 0 14px, #fff 14px 17px, var(--blue) 17px 31px, #fff 31px 34px, var(--green) 34px 48px, #fff 48px 51px);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: "Chiron GoRound TC", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.5; }
+.red { color: var(--red); } .blue { color: var(--blue); } .green { color: var(--green); }
+.stripe { height: 5px; background: var(--stripe); }
+.wrap { max-width: 640px; margin: 0 auto; padding: 0 22px; }
+
+/* 上方工具列 */
+.bar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
+.bar .in { max-width: 640px; margin: 0 auto; padding: 8px 14px; display: flex; align-items: center; gap: 8px; }
+.bar .ttl { flex: 1; font-weight: 700; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.btn { font: inherit; font-weight: 700; border: 1.5px solid #222; background: #fff; color: #222; border-radius: 999px; min-width: 44px; height: 40px; padding: 0 14px; font-size: 16px; cursor: pointer; }
+.btn:active { background: #222; color: #fff; }
+
+/* 封面 */
+.hero { text-align: center; padding: 34px 0 26px; }
+.hero img { width: min(78%, 360px); height: auto; }
+.hero .pre { color: var(--gray); margin: 14px 0 2px; font-size: 16px; }
+.hero h1 { margin: 0; font-size: 26px; }
+.hero .big { color: var(--red); font-size: 40px; font-weight: 700; margin: 4px 0 8px; letter-spacing: .08em; }
+.hero .meta { color: var(--gray); font-size: 14px; }
+.hero .stripe { margin: 22px auto 0; width: 100%; }
+
+.meaning { background: #f7f7f5; border-radius: 16px; padding: 18px 20px; margin: 10px 0 26px; font-size: 16px; line-height: 1.85; }
+.meaning h3 { margin: 0 0 6px; font-size: 18px; }
+
+.toc h3 { font-size: 18px; margin: 0 0 8px; }
+.toc ol { list-style: none; margin: 0; padding: 0; }
+.toc a { display: flex; align-items: baseline; gap: 8px; padding: 9px 4px; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+.toc .no { font-weight: 700; font-family: Arial, sans-serif; font-size: 15px; width: 24px; }
+.toc .t { font-weight: 700; font-size: 18px; }
+.toc .w { color: #666; font-size: 14px; margin-left: auto; text-align: right; }
+
+/* 每首歌 */
+.song { padding: 40px 0 34px; border-top: 5px solid transparent; border-image: var(--stripe) 1; border-image-slice: 1; }
+.song .no { font-family: Arial, sans-serif; font-weight: 700; font-size: 15px; }
+.song h2 { font-size: 34px; margin: 2px 0 4px; line-height: 1.2; }
+.star { width: 16px; height: 16px; margin-left: 8px; vertical-align: 6px; }
+.star.sm { width: 10px; height: 10px; margin-left: 3px; vertical-align: 14px; }
+.star.red { fill: var(--red); } .star.blue { fill: var(--blue); } .star.green { fill: var(--green); }
+.who { font-weight: 700; font-size: 18px; }
+.who .sub { color: var(--gray); font-weight: 400; font-size: 15px; }
+.credit { color: var(--gray); font-size: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.lyrics { font-size: var(--fs); }
+.st { margin-bottom: 1.5em; }
+.ln { margin: 0; line-height: 1.85; }
+.ph { display: inline-block; margin-right: .75em; }
+.ph:last-child { margin-right: 0; }
+.tag { color: var(--gray); font-size: .66em; font-weight: 700; margin-right: .15em; }
+.story { margin-top: 6px; background: #f7f7f5; border-radius: 14px; padding: 4px 18px; }
+.story summary { cursor: pointer; font-weight: 700; padding: 12px 0; font-size: 16px; list-style: none; }
+.story summary::-webkit-details-marker { display: none; }
+.story summary::after { content: "＋"; float: right; color: var(--gray); }
+.story[open] summary::after { content: "－"; }
+.story p { margin: 0 0 16px; font-size: 16px; line-height: 1.85; color: #333; }
+.top { display: inline-block; margin-top: 18px; color: var(--gray); font-size: 14px; text-decoration: none; }
+
+footer { text-align: center; color: #555; font-size: 14px; padding: 10px 0 40px; line-height: 1.9; }
+footer b { color: var(--ink); }
+
+/* 目錄抽屜 */
+.drawer { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.35); display: none; }
+.drawer.on { display: block; }
+.drawer .panel { position: absolute; left: 0; right: 0; bottom: 0; max-height: 82vh; overflow: auto; background: #fff; border-radius: 20px 20px 0 0; padding: 18px 20px calc(18px + env(safe-area-inset-bottom)); }
+.drawer .hd { display: flex; align-items: center; margin-bottom: 6px; }
+.drawer .hd h3 { flex: 1; margin: 0; font-size: 18px; }
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="stripe"></div>
+  <div class="in">
+    <button class="btn" id="tocBtn" aria-label="打開目錄">目錄</button>
+    <div class="ttl">《越頭》歌詞本</div>
+    <button class="btn" id="minus" aria-label="字縮小">A－</button>
+    <button class="btn" id="plus" aria-label="字放大">A＋</button>
+  </div>
+</div>
+
+<main class="wrap">
+  <header class="hero" id="top">
+    <img src="img/logo.png" alt="恁的演唱會 SONGS FOR YOU" width="900" height="393">
+    <p class="pre">恁的演唱會 第59場 暨</p>
+    <h1>《越頭》社區聯合發表會</h1>
+    <div class="big">歌詞本</div>
+    <div class="meta">2026.12.20｜臺北表演藝術中心　廣場天狼座</div>
+    <div class="stripe"></div>
+  </header>
+
+  <section class="meaning">
+    <h3>生命之歌《越頭》</h3>
+    「越頭」在台語裡意指「跨過頭、超過界線」。在日常裡，它是一個動作；在生命裡，它是一種狀態，蘊含「繼續行」與「毋放捨」的意象，象徵著人生中一次次跨越困境、轉過彎的勇氣與韌性。越過世代、越過時間，也越過那些因遷徙、流動與離散而被切斷、又重新編織的生活記憶。每一次「越頭」就是重生的瞬間。
+  </section>
+
+  <nav class="toc" aria-label="今日演出順序">
+    <h3>今日演出順序</h3>
+    <ol><li><a href="#s01"><span class="no red">01</span><span class="t">〈彼時〉</span><span class="w">謝銘祐</span></a></li><li><a href="#s02"><span class="no blue">02</span><span class="t">〈越頭〉</span><span class="w">謝銘祐</span></a></li><li><a href="#s03"><span class="no green">03</span><span class="t">〈青春鶴〉</span><span class="w">臺南七股．樹林社區</span></a></li><li><a href="#s04"><span class="no red">04</span><span class="t">〈行來遮〉</span><span class="w">高雄六龜．寶來社區</span></a></li><li><a href="#s05"><span class="no blue">05</span><span class="t">〈Fangsysai〉</span><span class="w">花蓮瑞穗．舞鶴</span></a></li><li><a href="#s06"><span class="no green">06</span><span class="t">〈等湧來〉</span><span class="w">澎湖．南方四島</span></a></li><li><a href="#s07"><span class="no red">07</span><span class="t">〈藝閣人生〉</span><span class="w">桃園大園．竹圍社區</span></a></li><li><a href="#s08"><span class="no blue">08</span><span class="t">〈離島〉</span><span class="w">高雄旗津．實踐新村</span></a></li><li><a href="#s09"><span class="no green">09</span><span class="t">〈龜厝〉</span><span class="w">宜蘭頭城．龜山島社區</span></a></li><li><a href="#s10"><span class="no red">10</span><span class="t">〈人生海啊海〉</span><span class="w">澎湖西嶼．內垵</span></a></li><li><a href="#s11"><span class="no blue">11</span><span class="t">〈搬戲〉</span><span class="w">宜蘭員山．結頭份社區</span></a></li><li><a href="#s12"><span class="no green">12</span><span class="t">〈過阮的港〉</span><span class="w">基隆暖暖．過港社區</span></a></li></ol>
+  </nav>
+
+  
+<section class="song" id="s01">
+  <div class="no red">01</div>
+  <h2>彼時<svg class="star red" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm blue" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who red">謝銘祐<span class="sub">｜社區演出引言</span></div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">彼時</span><span class="ph">青春微微</span><span class="ph">佇著伊</span><span class="ph">無張持</span></p><p class="ln"><span class="ph">父母</span><span class="ph">猶勇健</span><span class="ph">毋捌輕過</span><span class="ph">生活的擔</span></p><p class="ln"><span class="ph">時間</span><span class="ph">看阮無閒</span><span class="ph">囡仔出世</span></p></div><div class="st"><p class="ln"><span class="ph">啊～</span><span class="ph">阮徛佇路邊看家己</span></p><p class="ln"><span class="ph">當時</span><span class="ph">有雪黏佇少年鬢邊</span></p><p class="ln"><span class="ph">黃昏</span><span class="ph">原來會苦苦</span><span class="ph">帶淡薄仔甘味</span></p><p class="ln"><span class="ph">感謝你</span><span class="ph">陪阮</span><span class="ph">到即時</span></p><p class="ln"><span class="ph">…位彼時。</span></p></div></div>
+  
+</section>
+<section class="song" id="s02">
+  <div class="no blue">02</div>
+  <h2>越頭<svg class="star blue" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm green" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who blue">謝銘祐<span class="sub">｜社區演出引言</span></div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">坐佇口面</span><span class="ph">納涼</span><span class="ph">伊當無閒</span><span class="ph">佇灶跤</span></p><p class="ln"><span class="ph">當時來遮？</span><span class="ph">擋寒閘赤焱</span></p><p class="ln"><span class="ph">暗頓的彼尾魚</span><span class="ph">焦煎到拄好赤</span></p></div><div class="st"><p class="ln"><span class="ph">越頭</span><span class="ph">來時長長的路</span></p><p class="ln"><span class="ph">幸福</span><span class="ph">鹹甜酸苦</span></p><p class="ln"><span class="ph">一个人</span><span class="ph">一家伙</span><span class="ph">添來減去步啊步</span></p><p class="ln"><span class="ph">頭擺</span><span class="ph">交生活的功課</span></p><p class="ln"><span class="ph">頭前</span><span class="ph">猶偌濟風雨</span></p><p class="ln"><span class="ph">歡喜</span><span class="ph">原來濫一堆痛苦</span></p><p class="ln"><span class="ph">陪我坐佇人生即隻搖椅</span></p><p class="ln"><span class="ph">搖啊搖</span><span class="ph">搖啊搖</span></p></div></div>
+  
+</section>
+<section class="song" id="s03">
+  <div class="no green">03</div>
+  <h2>青春鶴<svg class="star green" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm red" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who green">臺南七股．樹林社區</div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">樹仔跤</span><span class="ph">若我的全世界</span><span class="ph">到今猶離袂開的所在</span></p><p class="ln"><span class="ph">平散平苦</span><span class="ph">車做衫</span><span class="ph">穿到破著補</span></p><p class="ln"><span class="ph">萬能西瓜綿</span><span class="ph">焉怎煮攏好</span></p><p class="ln"><span class="ph">有工</span><span class="ph">著來做</span></p><p class="ln"><span class="ph">保庇</span><span class="ph">鶴陣三冬做一科</span></p></div><div class="st"><p class="ln"><span class="ph">青春鶴</span><span class="ph">飛啊飛</span></p><p class="ln"><span class="ph">飛過阮拖過的牛</span><span class="ph">硩的甘蔗</span><span class="ph">耍的溪</span></p><p class="ln"><span class="ph">青春鶴</span><span class="ph">猶會飛</span></p><p class="ln"><span class="ph">咱的劇情當食膠</span><span class="ph">猶未搬到戲尾</span></p></div></div>
+  <details class="story"><summary>社區故事</summary><p>樹林社區舊名「樹仔腳」，因庄內四周種滿黃槿樹。先民抵臺，初居府城寧南檨仔林後遷州仔尾（今永康區鹽行）開闢鹽田，經營鹽務，獲利甚豐。後因洪水為患，遷移至西港蚶西港，繼續從事曬鹽產業。寶安宮白鶴陣始創於日治時代昭和三年（1928年），適逢西港香戊辰香科，村民力倡組織「白鶴陣」武陣，以便於刈香護聖駕。當年村民以藝陣維繫社群，也為勞動節奏注入靈魂。隨著鹽田關閉與青年外流，藝陣沉寂數十年。近年耆老與青年復振白鶴，如同地方記憶的再生：在流失與復甦之間，重新召喚人與土地的連結，也讓文化成為凝聚的力量。</p></details>
+</section>
+<section class="song" id="s04">
+  <div class="no red">04</div>
+  <h2>行來遮<svg class="star red" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm blue" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who red">高雄六龜．寶來社區</div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">行來遮</span></p><p class="ln"><span class="ph">哪會無路無厝無電火</span><span class="ph">毋是有趁有食有好過</span></p><p class="ln"><span class="ph">喙齒根</span><span class="ph">咬絚絚</span><span class="ph">目屎那行那流</span><span class="ph">手那撥</span></p><p class="ln"><span class="ph">開路</span><span class="ph">拋荒</span><span class="ph">袂曉硬學一田一園</span></p><p class="ln"><span class="ph">成家</span><span class="ph">飼囝</span><span class="ph">日子𤆬阮一磚一瓦</span></p></div><div class="st"><p class="ln"><span class="ph">行來遮</span></p><p class="ln"><span class="ph">樹薯收完隨著佈稻仔</span><span class="ph">番麥即期無媠等豬仔</span></p><p class="ln"><span class="ph">佗位有穡頭會記得喝一聲</span></p></div><div class="st"><p class="ln"><span class="ph">行來遮</span></p><p class="ln"><span class="ph">艱苦逐工做伊晃笱仔</span><span class="ph">阮嘛當做食補吞心肝</span></p><p class="ln"><span class="ph">目一下𥍉</span><span class="ph">做公做媽</span></p><p class="ln"><span class="ph">好命歹命</span><span class="ph">總嘛行來遮</span></p></div></div>
+  <details class="story"><summary>社區故事</summary><p>2009年莫拉克風災重創六龜寶來，洪流捲走家園與果園，也帶走居民的安定與依靠。人們被迫遷徙、分開，遷居外地或安置於異地的永久屋基地，留下的人在滿目瘡痍的山谷裡重建生活，災難帶走的不僅只生命，還有文化、生活，不再回到原有的位置或狀態。十多年後，山坡上長出新樹、溫泉重啟、青年返鄉開民宿與手作坊，這片土地學會與創傷共處，人也是。災難不僅摧毀，也催生重生的契機。人們在重建過程中重新定義「家」的意義，讓斷裂的山村再度成為能呼吸的地方。</p></details>
+</section>
+<section class="song" id="s05">
+  <div class="no blue">05</div>
+  <h2>Fangsysai<svg class="star blue" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm green" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who blue">花蓮瑞穗．舞鶴</div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">日子</span><span class="ph">攏生做誠成</span></p><p class="ln"><span class="ph">生活</span><span class="ph">伊無咧客氣</span></p><p class="ln"><span class="ph">山的彼爿</span><span class="ph">山的即爿</span></p><p class="ln"><span class="ph">毋管對佗來</span><span class="ph">咱攏為明仔載</span><span class="ph">無閒</span></p></div><div class="st"><p class="ln"><span class="ph">土地</span><span class="ph">長出甚麼花來</span></p><p class="ln"><span class="ph">時間</span><span class="ph">會自己安排</span></p></div><div class="st"><p class="ln"><span class="ph">Fangsysai</span><span class="ph">是柴煙香</span></p><p class="ln"><span class="ph">Fangsysai</span><span class="ph">讓安了心茶香</span></p><p class="ln"><span class="ph">Fangsysai</span><span class="ph">眼睛為之一亮咖啡香</span></p><p class="ln"><span class="ph">恁仔細</span><span class="ph">咱的即个所在</span><span class="ph">有芳</span></p></div></div>
+  <details class="story"><summary>社區故事</summary><p>花蓮瑞穗的茶鄉，是島內移民史的一頁。1950–60 年代，許多來自西部的農戶響應政府的「東遷政策」，帶著農具與信仰翻山越嶺來到花東縱谷開墾，在陌生的山谷裡重建生活。初來乍到的他們與阿美族、客家、閩南移民共築新聚落，身份與語言都在變化，在此生根、開墾、建立社群，一代又一代，把「他鄉」轉化為「我鄉」。瑞穗的茶香不只是產業的象徵，更是離散者的生活印記，在遷徙與融合之間，形成屬於臺灣東部的獨特文化地景，也是「離散臺灣」的日常風景。</p></details>
+</section>
+<section class="song" id="s06">
+  <div class="no green">06</div>
+  <h2>等湧來<svg class="star green" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm red" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who green">澎湖．南方四島</div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">飛來一蕊雲</span><span class="ph">看若一隻船</span></p><p class="ln"><span class="ph">招無牽罟摃湧</span><span class="ph">廟埕陪海閒閒</span></p><p class="ln"><span class="ph">高粱換瓦斯</span><span class="ph">水龜擔水去</span></p><p class="ln"><span class="ph">日子伊躼躼長</span><span class="ph">釣無幾隻魚</span></p></div><div class="st"><p class="ln"><span class="ph">等湧來</span><span class="ph">敢有改？</span></p><p class="ln"><span class="ph">日出又日落</span><span class="ph">歌咱嘛照哼</span><span class="ph">佳哉</span><span class="ph">佳哉</span></p><p class="ln"><span class="ph">等湧來</span><span class="ph">反未來</span></p><p class="ln"><span class="ph">船出海入港</span><span class="ph">魚啊人啊夢</span><span class="ph">一湧一湧</span></p><p class="ln"><span class="ph">滿載</span></p></div></div>
+  <details class="story"><summary>社區故事</summary><p>澎湖南方四島（東吉、西吉、東嶼坪、西嶼坪）位於臺灣最南端海域，曾是繁忙的漁撈基地，受社會變遷、國家政策影響，如今多已無人居住。移居高雄、臺南的後代，仍以王爺與媽祖信仰維繫與島嶼的連結。每年返航祭典，是一次跨越時空的回歸：船行過海，信仰回到故鄉。離散者以信仰取代地理的歸屬，讓島嶼在精神層面繼續存在。海洋既是離開的路，也是回家的方向，使離散成為持續延展的文化航程。</p></details>
+</section>
+<section class="song" id="s07">
+  <div class="no red">07</div>
+  <h2>藝閣人生<svg class="star red" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm blue" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who red">桃園大園．竹圍社區</div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">透早燃的彼鈷茶</span></p><p class="ln"><span class="ph">今馬來啉拄好勢</span></p><p class="ln"><span class="ph">狀元金牌</span><span class="ph">日頭落海</span></p><p class="ln"><span class="ph">飛凌機逐走</span><span class="ph">未來</span></p></div><div class="st"><p class="ln"><span class="ph">練到今的手尾力</span></p><p class="ln"><span class="ph">一招功夫硬討趁</span></p><p class="ln"><span class="ph">做粿食粿</span><span class="ph">番薯籤糜</span></p><p class="ln"><span class="ph">豬油粕加減仔配</span></p></div><div class="st"><p class="ln"><span class="ph">藝閣紡啊紡</span></p><p class="ln"><span class="ph">王公袓仔當時過火？</span></p><p class="ln"><span class="ph">鬧熱的戲園</span><span class="ph">泅水的人客</span></p><p class="ln"><span class="ph">咱當時會閣做伙？</span></p></div><div class="st"><p class="ln"><span class="ph">藝閣紡啊紡</span></p><p class="ln"><span class="ph">閃啊爍啊人生短短</span></p><p class="ln"><span class="ph">有好添有䆀記持積即濟</span></p><p class="ln"><span class="ph">咱逐工夢中相揣</span></p></div><div class="st"><p class="ln"><span class="ph">在地</span><span class="ph">外地</span><span class="ph">心若佇遮</span><span class="ph">遮著是家</span></p><p class="ln"><span class="ph">離開</span><span class="ph">轉來</span><span class="ph">拄好經過</span><span class="ph">海風咧吹</span></p></div></div>
+  <details class="story"><summary>社區故事</summary><p>大園竹圍是桃園海岸線上的老聚落，早期漁牧生活演變為農漁產交易中心，曾因漁業興盛、鰻魚外銷致富。隨著第三航廈與航空城計畫推進，村落逐步拆遷，居民面臨搬遷與補償的抉擇。祖厝、廟宇、巷弄記憶被納入開發藍圖，地方文化逐漸淡出地景。社區長輩、青年與文化團體以藝閣文化、攝影、田調與展演保存村落樣貌，讓消逝前的家園被看見。竹圍象徵臺灣現代化過程中，被迫漂泊的靈魂。</p></details>
+</section>
+<section class="song" id="s08">
+  <div class="no blue">08</div>
+  <h2>離島<svg class="star blue" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm green" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who blue">高雄旗津．實踐新村</div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph"><span class="tag">（華）</span>就那樣離開了母親的島</span></p><p class="ln"><span class="ph">就這樣靠岸了孩子的島</span></p><p class="ln"><span class="ph">一路從熟悉的海連天</span><span class="ph">到陌生的港口邊</span></p><p class="ln"><span class="ph">汗與淚</span><span class="ph">一樣鹹</span></p></div><div class="st"><p class="ln"><span class="ph"><span class="tag">（台）</span>漆袂完的油漆</span><span class="ph">磨袂完的鉎</span></p><p class="ln"><span class="ph">囝仔伊暝日大</span><span class="ph">衫嘛著車</span></p></div><div class="st"><p class="ln"><span class="ph"><span class="tag">（台）</span>阮覺是過袂過生活即關</span><span class="ph">看頭前伊竟然有縫</span></p><p class="ln"><span class="ph">一見著光</span><span class="ph"><span class="tag">（客）</span>頭嘛毋轉</span></p></div><div class="st"><p class="ln"><span class="ph"><span class="tag">（華）</span>我離開一座島</span><span class="ph">踏上離島</span></p><p class="ln"><span class="ph">反正老天的玩笑</span><span class="ph">又不是頭一遭</span></p></div><div class="st"><p class="ln"><span class="ph"><span class="tag">（台）</span>阮啥物攏會做</span><span class="ph">只要規家一頓燒</span></p><p class="ln"><span class="ph"><span class="tag">（華）</span>今天的黃魚還不錯</span><span class="ph">過來吃</span></p></div></div>
+  <details class="story"><summary>社區故事</summary><p>旗津這座狹長的海島，孤懸島外，與鼓山對立，承載著另一群島民的漂流故事。1955年大陳島撤退後，部分大陳居民被安置在高雄旗津的「實踐新村」，他們帶著「吳語台州話」（大陳話）的地方語言、信仰與捕魚技藝，在港灣邊重建生活，形成一個具有獨特文化和信仰的大陳人社區。數十年後，旗津成為融合多族群文化的海上社群，於是居民既是高雄人，同時也是大陳人、客家人、漁民、新移民等。這種多重身份的共存，映照出臺灣族群的複雜層次。漂泊與安身並非二元對立，而是一種在歷史流動中延續的生活姿態，並且練就應付生活的各種技能。</p></details>
+</section>
+<section class="song" id="s09">
+  <div class="no green">09</div>
+  <h2>龜厝<svg class="star green" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm red" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who green">宜蘭頭城．龜山島社區</div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">開門小㩮頭</span></p><p class="ln"><span class="ph">故鄉即爾近嘛即爾遠</span></p><p class="ln"><span class="ph">飄浪往往攏會想欲轉</span></p><p class="ln"><span class="ph">思念哪會比樹莓較酸？</span></p></div><div class="st"><p class="ln"><span class="ph">龜尾是搖向西抑東？</span></p><p class="ln"><span class="ph">阮暝日猶咧補薯榔染的網</span></p></div><div class="st"><p class="ln"><span class="ph">風吹的角七十二</span></p><p class="ln"><span class="ph">一飛懸着將咱𤆬對過去</span></p><p class="ln"><span class="ph">寸子伊拍袂着騙咱離鄕的土匪</span></p><p class="ln"><span class="ph">毋甘龜壁傷痕累累</span></p></div><div class="st"><p class="ln"><span class="ph">龜石沖久攏會圓</span></p><p class="ln"><span class="ph">硫磺鼻久變成牛奶味</span></p><p class="ln"><span class="ph">子孫年久月深</span></p><p class="ln"><span class="ph">即隻龜只賰風景</span></p><p class="ln"><span class="ph">飛懸的彼隻風吹</span><span class="ph">吼袂停</span></p></div></div>
+  <details class="story"><summary>社區故事</summary><p>1977年，政府以軍事考量撤離龜山島居民，全島僅留下風與鳥。原以「靠海吃海」漁業為生的島民被遷至頭城大溪，在陌生的土地上重建生活。然而，他們從未真正離開，漁場仍在那片海上，許多人至今仍出海作業，往返於頭城與龜山之間。離開，卻又像未曾離去。每年媽祖返鄉，成為島與島之間的精神航線。龜山島的撤離是一場國家政策下的集體離散，也是一段不願被遺忘的海洋記憶。島民以儀式與口述記憶守望著家鄉，讓無人之島依舊有人情，以回望的方式，將認同定錨在記憶與祭儀之中。</p></details>
+</section>
+<section class="song" id="s10">
+  <div class="no red">10</div>
+  <h2>人生海啊海<svg class="star red" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm blue" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who red">澎湖西嶼．內垵</div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">引擎共催落去</span><span class="ph">來去揣海龍王討寡菜錢</span></p><p class="ln"><span class="ph">鸚哥石斑白腹土魠小卷仔</span><span class="ph">阮規傢伙仔攏靠恁食穿</span></p></div><div class="st"><p class="ln"><span class="ph">對少年爬的山</span><span class="ph">伊哪會一歲一歲那來那崎</span></p><p class="ln"><span class="ph">擔水飼豬做穡抾柴補網仔</span><span class="ph">哪有閒做夢攏序細爾爾</span></p></div><div class="st"><p class="ln"><span class="ph">規排的電光劍</span><span class="ph">一暝落欲十寡遍網</span></p><p class="ln"><span class="ph">魚啊魚</span><span class="ph">汝是泅去佗</span><span class="ph">da?</span></p></div><div class="st"><p class="ln"><span class="ph">人生海啊海</span><span class="ph">隨船晃啊晃</span></p><p class="ln"><span class="ph">今仔日若掠無</span><span class="ph">咱猶有明仔載</span></p><p class="ln"><span class="ph">人生海啊海</span><span class="ph">艱苦揣無時間通哀</span></p><p class="ln"><span class="ph">未來大湧小湧</span><span class="ph">交予天安排</span></p></div><div class="st"><p class="ln"><span class="ph">無情的螺仔勾</span><span class="ph">一出手上無百寡寡斤</span></p><p class="ln"><span class="ph">牌啊牌當時才會到</span><span class="ph">da?</span></p></div></div>
+  <details class="story"><summary>社區故事</summary><p>西嶼內垵是澎湖最西端的老漁村之一，昔日漁船滿港、曬魚滿灘，如今只剩零星老漁民與風浪。青年多已外移，留下的長者繼續捕魚、撿螺，每日清晨的流動菜車陪伴居民一起渡日子。離散在這裡是一種緩慢的退潮，村子的王爺信仰仍是海邊最後的燈火。節慶與口述故事支撐著社群記憶，讓地方文化未曾斷裂。內垵的故事所述說的，離散不只是離開，也包括留下的人，在靜默中守護故鄉的各種樣貌。</p></details>
+</section>
+<section class="song" id="s11">
+  <div class="no blue">11</div>
+  <h2>搬戲<svg class="star blue" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm green" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who blue">宜蘭員山．結頭份社區</div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">清山清水清戲魂</span><span class="ph">結情結緣結頭份</span></p><p class="ln"><span class="ph">五百年前豉好好</span><span class="ph">同心同力同渡船</span></p></div><div class="st"><p class="ln"><span class="ph"><span class="tag">（女）</span>彼欉老茄苳</span><span class="ph">唸過寡濟歌</span></p><p class="ln"><span class="ph">對阿祖阿公唸到我做嬤</span></p><p class="ln"><span class="ph"><span class="tag">（男）</span>大路一直開</span><span class="ph">瓦茨起路邊</span></p><p class="ln"><span class="ph">以早是林地水田牛路巷</span><span class="ph">伊～</span></p></div><div class="st"><p class="ln"><span class="ph"><span class="tag">（女）</span>車衫車到老</span><span class="ph"><span class="tag">（男）</span>做園做土水</span></p><p class="ln"><span class="ph"><span class="tag">（合）</span>牽伯仔的衫去看楊麗花</span></p><p class="ln"><span class="ph">我猶會記得</span></p></div><div class="st"><p class="ln"><span class="ph"><span class="tag">（男）</span>對這个所在</span><span class="ph">我啊你啊牽著伊</span></p><p class="ln"><span class="ph"><span class="tag">（女）</span>咱那做那種</span><span class="ph">那煮那唱那牽絲</span></p></div><div class="st"><p class="ln"><span class="ph"><span class="tag">（合）</span>感謝即片土地育飼</span></p><p class="ln"><span class="ph">拍損人物會予雷公摃死</span></p><p class="ln"><span class="ph">當時咱會變成天頂真媠彼粒星</span></p><p class="ln"><span class="ph">顧著囝孫仔唱規暝</span><span class="ph">伊～</span></p></div><div class="st"><p class="ln"><span class="ph"><span class="tag">（間奏）</span>我來唸歌囉</span></p><p class="ln"><span class="ph">挨啊囉低挨～</span></p></div></div>
+  <details class="story"><summary>社區故事</summary><p>結頭份社區鄰近雪山山脈山麓湧泉帶，好山好水孕育品質優良的竹筍與稻米。「結」乃是宜蘭地區拓墾組織的基本單位，結有頭人，稱為結首，結頭份指的是結首所分得的田份。社區大廟讚化宮廟前有一棵千年茄苳樹，村民敬為「大樹公」，樹蔭下是發展出台灣本土歌仔戲原型「落地掃」，結頭份社區可說是台灣歌仔戲的發源地，「彼欉老茄苳，唸過寡濟歌」，社區居民經常在樹下練唱展演，傳承發源於當地的「本地歌仔」。</p></details>
+</section>
+<section class="song" id="s12">
+  <div class="no green">12</div>
+  <h2>過阮的港<svg class="star green" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg><svg class="star sm red" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8Z"/></svg></h2>
+  <div class="who green">基隆暖暖．過港社區</div>
+  <div class="credit">詞曲／謝銘祐</div>
+  <div class="lyrics"><div class="st"><p class="ln"><span class="ph">第三支手</span><span class="ph">是綁著我的傘</span></p><p class="ln"><span class="ph">行過暖江橋</span><span class="ph">今仔日攏袂孤單</span></p><p class="ln"><span class="ph">彼條鐵支路</span><span class="ph">即條基隆河</span></p><p class="ln"><span class="ph">南風北風</span><span class="ph">遮規年落雨</span></p></div><div class="st"><p class="ln"><span class="ph">也去學師仔</span><span class="ph">也去揹土炭</span></p><p class="ln"><span class="ph">佇日子內底盤撋</span><span class="ph">討海也討到靠岸</span></p></div><div class="st"><p class="ln"><span class="ph">阮佇遮</span><span class="ph">過阮的港</span></p><p class="ln"><span class="ph">鷹仔嘛知</span><span class="ph">石面桶嘛知</span><span class="ph">無閒通做夢</span></p><p class="ln"><span class="ph">艱苦散赤</span><span class="ph">嘛著過</span><span class="ph">港矣</span></p><p class="ln"><span class="ph">我生出翅仔</span><span class="ph">身邊有伴</span></p><p class="ln"><span class="ph">若猶有夢</span><span class="ph">自由爾爾</span></p></div></div>
+  <details class="story"><summary>社區故事</summary><p>過港，古時是下游至中游經濟發展的基隆河河段，早期設有港口，茶葉、藍染大菁皆由渡船運送至淡水碼頭，經濟繁榮過客如織。國民政府來台成為戰時機關疏散地後，各種宿舍相繼建設成村。命運如其名一樣，歷經各世代人群在此地停留輾轉。但有一群人，從外地遷徙而來，選擇在這個河畔多雨的村落定居成家，辛苦的勞動換來落地的根脈，彼此照應友善高齡，守護社區珍寶自然景觀「壺穴」，踏踏實實的過日子，「若猶有夢，自由爾爾」。</p></details>
+</section>
+
+  <footer>
+    <div class="stripe" style="margin-bottom:18px"></div>
+    <div><b>主辦</b>　謝銘祐與麵包車樂團｜透南風文化創意有限公司</div>
+    <div><b>贊助</b>　永豐金控｜永豐銀行</div>
+    <a class="top" href="#top">回到最上面 ↑</a>
+  </footer>
+</main>
+
+<div class="drawer" id="drawer" role="dialog" aria-label="目錄">
+  <div class="panel">
+    <div class="hd"><h3>今日演出順序</h3><button class="btn" id="close" aria-label="關閉目錄">關閉</button></div>
+    <nav class="toc"><ol><li><a href="#s01"><span class="no red">01</span><span class="t">〈彼時〉</span><span class="w">謝銘祐</span></a></li><li><a href="#s02"><span class="no blue">02</span><span class="t">〈越頭〉</span><span class="w">謝銘祐</span></a></li><li><a href="#s03"><span class="no green">03</span><span class="t">〈青春鶴〉</span><span class="w">臺南七股．樹林社區</span></a></li><li><a href="#s04"><span class="no red">04</span><span class="t">〈行來遮〉</span><span class="w">高雄六龜．寶來社區</span></a></li><li><a href="#s05"><span class="no blue">05</span><span class="t">〈Fangsysai〉</span><span class="w">花蓮瑞穗．舞鶴</span></a></li><li><a href="#s06"><span class="no green">06</span><span class="t">〈等湧來〉</span><span class="w">澎湖．南方四島</span></a></li><li><a href="#s07"><span class="no red">07</span><span class="t">〈藝閣人生〉</span><span class="w">桃園大園．竹圍社區</span></a></li><li><a href="#s08"><span class="no blue">08</span><span class="t">〈離島〉</span><span class="w">高雄旗津．實踐新村</span></a></li><li><a href="#s09"><span class="no green">09</span><span class="t">〈龜厝〉</span><span class="w">宜蘭頭城．龜山島社區</span></a></li><li><a href="#s10"><span class="no red">10</span><span class="t">〈人生海啊海〉</span><span class="w">澎湖西嶼．內垵</span></a></li><li><a href="#s11"><span class="no blue">11</span><span class="t">〈搬戲〉</span><span class="w">宜蘭員山．結頭份社區</span></a></li><li><a href="#s12"><span class="no green">12</span><span class="t">〈過阮的港〉</span><span class="w">基隆暖暖．過港社區</span></a></li></ol></nav>
+  </div>
+</div>
+
+<script>
+(function () {
+  var sizes = [17, 19, 21, 24, 27, 31, 35], key = "yuetou-fs", i = 2;
+  try { var v = parseInt(localStorage.getItem(key), 10); if (!isNaN(v) && v >= 0 && v < sizes.length) i = v; } catch (e) {}
+  function apply() {
+    document.documentElement.style.setProperty("--fs", sizes[i] + "px");
+    try { localStorage.setItem(key, i); } catch (e) {}
+  }
+  apply();
+  document.getElementById("plus").onclick = function () { if (i < sizes.length - 1) { i++; apply(); } };
+  document.getElementById("minus").onclick = function () { if (i > 0) { i--; apply(); } };
+  var dr = document.getElementById("drawer");
+  document.getElementById("tocBtn").onclick = function () { dr.classList.add("on"); };
+  document.getElementById("close").onclick = function () { dr.classList.remove("on"); };
+  dr.onclick = function (e) { if (e.target === dr || e.target.closest("a")) dr.classList.remove("on"); };
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+  }
+})();
+</script>
+</body>
+</html>
