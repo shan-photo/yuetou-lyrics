@@ -10,7 +10,7 @@
 
 ## 更新歌詞
 1. 改 `index.html` 裡的歌詞
-2. 把 `sw.js` 的 `VERSION` 改成下一號（例如 `yuetou-v3`），手機才會拿到新版
+2. 把 `sw.js` 的 `VERSION` 改成下一號（例如 `yuetou-v4`），手機才會拿到新版
 
 ## 字型
 Chiron GoRound TC（SIL Open Font License 1.1，見 `fonts/OFL.txt`），只收錄網頁用到的字。
