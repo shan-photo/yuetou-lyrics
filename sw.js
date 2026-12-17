@@ -1,6 +1,6 @@
 // 離線快取：打開過一次，現場沒網路也看得到。
 // 歌詞有更新時，把 VERSION 改一個數字再推上 GitHub。
-const VERSION = "yuetou-v2";
+const VERSION = "yuetou-v3";
 const FILES = ["./", "index.html", "manifest.webmanifest", "img/logo.png", "img/icon-192.png",
   "img/icon-512.png", "img/apple-touch-icon.png", "fonts/chiron-regular.woff2", "fonts/chiron-bold.woff2"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES))); self.skipWaiting(); });
